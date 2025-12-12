@@ -11,14 +11,11 @@ import {
   onSnapshot
 } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
-import { 
-  loadConfig, 
-  getFirebaseConfig, 
-  getGeminiConfig, 
-  getGoogleSheetsUrl,
-  getAppsScriptUrl,
-  getGoogleDriveLink
-} from './config.js';
+// ...existing code...
+import { loadConfig, getGeminiConfig, getGoogleSheetsUrl, getFirebaseConfig, getGoogleDriveLink, getAppsScriptUrl } from "./config.js";
+// ...existing code...
+
+
 
 // 2. Load configuration and initialize app
 let config;

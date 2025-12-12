@@ -1,7 +1,7 @@
 // config.js - Environment configuration loader
 // This file loads environment variables from env.js
 
-import { ENV } from './env.js';
+import { ENV } from "./env.js";
 
 export async function loadConfig() {
   // Simply return the ENV object from env.js
